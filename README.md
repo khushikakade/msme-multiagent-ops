@@ -1,6 +1,6 @@
 # Multi-Agent AI/ML Operations System for Indian MSME & D2C Businesses
 
-An industry-oriented, multi-agent AI/ML system for automating and intelligently coordinating the operations of Indian micro, small, and D2C businesses handling customised and made-to-order products (e.g., custom T-shirt & merchandise brands like DwiSakhi, personalised gifting, wedding/event merchandise, and handmade product businesses).
+An industry-oriented, multi-agent AI/ML system for automating and intelligently coordinating the operations of Indian micro, small, and D2C businesses handling customised and made-to-order products (e.g., custom T-shirt & merchandise brands, personalised gifting, wedding/event merchandise, and handmade product businesses).
 
 ## Objectives
 
