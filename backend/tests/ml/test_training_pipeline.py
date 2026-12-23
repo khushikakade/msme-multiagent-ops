@@ -10,7 +10,7 @@ def test_benchmark_training_logs_mlflow_and_saves_artifacts(
 ) -> None:
     """Pipeline computes ROC-AUC/F1/MAE/RMSE, logs to MLflow, and saves models."""
     artifact_dir = tmp_path / "models"
-    tracking_uri = (tmp_path / "mlruns").as_uri()
+    tracking_uri = f"sqlite:///{(tmp_path / 'mlflow.db').as_posix()}"
     version = "v0.1.0-test"
 
     results = run_benchmark_training(
