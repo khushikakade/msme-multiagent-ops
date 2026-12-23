@@ -14,3 +14,4 @@ psycopg[binary]
 python-dotenv
 pytest
 ruff
+langgraph
