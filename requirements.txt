@@ -15,3 +15,4 @@ python-dotenv
 pytest
 ruff
 langgraph
+mlflow
